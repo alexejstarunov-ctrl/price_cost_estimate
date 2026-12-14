@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:42:11.893Z",
+  "updatedAt": "2026-12-14T20:26:39.321Z",
   "sources": [
     {
       "name": "Профи.ру",
@@ -9,7 +9,7 @@
     {
       "name": "Авито",
       "status": "blocked",
-      "note": "HTTP 429"
+      "note": "HTTP 439"
     },
     {
       "name": "Яндекс Услуги",
